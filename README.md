@@ -4,11 +4,14 @@ My implementation of the Sprite Batcher exemple from [SDL GPU Examples](https://
 
 ## Dependancy
 
+* glslc
 * libsdl3
 
 ## Compile
 
 ```SH
+glslc -fshader-stage=vertex  ravioli.vert.hlsl -o ravioli.vert.spv
+glslc -fshader-stage=fragment  ravioli.frag.hlsl -o ravioli.frag.spv
 gcc -lSDL3 *.c -o spriteBatcherExample
 ```
 
